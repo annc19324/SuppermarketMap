@@ -1,0 +1,7 @@
+Flask==2.2.5
+folium==0.14.0
+geopandas==0.14.0
+osmnx==1.2.2
+gunicorn
+geopy
+pandas
